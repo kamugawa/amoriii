@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você, Meu Amor ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Seção 1: Tela Inicial -->
+    <section id="intro" class="section">
+        <div class="stars-container">
+            <div class="stars"></div>
+            <div class="stars2"></div>
+            <div class="stars3"></div>
+        </div>
+        <div class="intro-content">
+            <div class="floating-hearts-intro">
+                <div class="heart-intro">💕</div>
+                <div class="heart-intro">❤️</div>
+                <div class="heart-intro">💖</div>
+                <div class="heart-intro">💕</div>
+                <div class="heart-intro">❤️</div>
+            </div>
+            <h1 class="intro-title">Para Você, Meu Amor</h1>
+            <p class="intro-subtitle">A rosa da minha vida ✨</p>
+            <button id="start-btn" class="start-button">
+                <span>Começar ❤️</span>
+                <div class="button-stars"></div>
+            </button>
+        </div>
+    </section>
+
+    <!-- Seção 2: Texto Romântico -->
+    <section id="romantic-text" class="section">
+        <div class="romantic-background">
+            <div class="floating-particles">
+                <div class="particle-romantic"></div>
+                <div class="particle-romantic"></div>
+                <div class="particle-romantic"></div>
+                <div class="particle-romantic"></div>
+                <div class="particle-romantic"></div>
+            </div>
+        </div>
+        <div class="text-container">
+            <div class="moon-decoration">🌙</div>
+            <h2 id="romantic-message" class="romantic-title"></h2>
+            <div class="sparkles">
+                <span class="sparkle">✨</span>
+                <span class="sparkle">⭐</span>
+                <span class="sparkle">✨</span>
+                <span class="sparkle">⭐</span>
+                <span class="sparkle">✨</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Player de Música -->
+    <section id="music-section" class="section">
+        <div class="music-container">
+            <div class="music-visual">
+                <img src="https://th.bing.com/th/id/R.572ecec830e0a61ef721c3e04b857f6e?rik=vVBWZ9lfoE1W4g&riu=http%3a%2f%2fpa1.narvii.com%2f6333%2fc6ed3e9622a80cbbb6fab86290127126ea6ec9a5_00.gif&ehk=KWyon6J4nhWbNosrgvR1Amtqq4YapiUcqM5rJNyhhCM%3d&risl=&pid=ImgRaw&r=0" alt="Romantic Animation" class="music-gif">
+                <div class="music-glow"></div>
+            </div>
+            <div class="music-player">
+                <div class="player-info">
+                    <h3> Música Especial 🎵</h3>
+                    <p>Feita com amor para você ouvir ❤️</p>
+                </div>
+                <div class="player-controls">
+                    <button id="play-btn" class="play-button">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+               <audio id="romantic-audio" preload="auto">
+  <source src="1.mp3" type="audio/mpeg">
+</audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: Galeria -->
+    <section id="gallery-section" class="section">
+        <div class="gallery-intro">
+            <h3 class="gallery-title">Fotinhas 📸</h3>
+            <div class="click-me-gif">
+                <div class="click-indicator">
+                    <span>Clique aqui para ver! 💕</span>
+                    <div class="pulse-ring"></div>
+                </div>
+            </div>
+        </div>
+        <div id="gallery-modal" class="gallery-modal">
+            <div class="gallery-content">
+                <button class="close-gallery">&times;</button>
+                <h3>❤️</h3>
+                <div class="carousel-container">
+                    <div class="carousel" id="carousel">
+                        <div class="slide active">
+                            <img src="1.jpg" alt="Memória 1">
+                         
+                        </div>
+                        <div class="slide">
+                            <img src="2.jpg" alt="Memória 2">
+                     
+                        </div>
+                        <div class="slide">
+                            <img src="3.jpg" alt="Memória 3">
+                      
+                        </div>
+                        <div class="slide">
+                            <img src="5.jpg" alt="Memória 4">
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 5: Pokébola Surpresa -->
+    <section id="pokeball-section" class="section">
+        <div class="pokeball-container">
+            <h2>Uma última surpresa para você... 🎁</h2>
+            <div class="pokeball" id="pokeball">
+                <div class="pokeball-top"></div>
+                <div class="pokeball-bottom"></div>
+                <div class="pokeball-center">
+                    <div class="pokeball-button"></div>
+                </div>
+                <div class="pokeball-shine"></div>
+            </div>
+            <p class="pokeball-instruction">Clique na Pokébola! ✨</p>
+        </div>
+        
+        <!-- Surpresa Final -->
+        <div id="final-surprise" class="final-surprise">
+            <div class="surprise-content">
+                <img src="https://th.bing.com/th/id/R.c7caa156828cdcc00f987aff54d8b274?rik=jJubYDlwoA9vmQ&riu=http%3a%2f%2f31.media.tumblr.com%2fc7caa156828cdcc00f987aff54d8b274%2ftumblr_mqiegtAI6F1sc7uawo1_400.gif&ehk=0gUFQFfnkcFUIX%2fDAR4D%2fbyHN3igFG9qTJpaKcWmON0%3d&risl=&pid=ImgRaw&r=0" alt="Coração Animado" class="surprise-gif">
+                <h3>Eu te amo um tantão ❤️</h3>
+                <p>Me perdoa por não ser o melhor todos os dias.<br>Você é a pessoa mais especial da minha vida! e nunca vou desistir de você !! 💕</p>
+                <div class="floating-hearts">
+                    <div class="heart">❤️</div>
+                    <div class="heart">💕</div>
+                    <div class="heart">💖</div>
+                    <div class="heart">💝</div>
+                    <div class="heart">💗</div>
+                    <div class="heart">❤️</div>
+                    <div class="heart">💕</div>
+                    <div class="heart">💖</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Extra: Animação da Galáxia (removida do fluxo principal) -->
+    <section id="galaxy" class="section hidden">
+        <div class="galaxy-container">
+            <div class="galaxy-spiral"></div>
+            <div class="particles-container">
+                <div class="particle" style="--delay: 0s; --duration: 8s;"></div>
+                <div class="particle" style="--delay: 1s; --duration: 10s;"></div>
+                <div class="particle" style="--delay: 2s; --duration: 12s;"></div>
+                <div class="particle" style="--delay: 3s; --duration: 9s;"></div>
+                <div class="particle" style="--delay: 4s; --duration: 11s;"></div>
+                <div class="particle" style="--delay: 5s; --duration: 7s;"></div>
+            </div>
+        </div>
+        <div class="moon-container">
+            <div class="moon">
+                <div class="moon-crater crater1"></div>
+                <div class="moon-crater crater2"></div>
+                <div class="moon-crater crater3"></div>
+                <div class="moon-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    
+<script>
+  const playBtn = document.getElementById('play-btn');
+  const audio = document.getElementById('romantic-audio');
+  const progressBar = document.querySelector('.progress-bar');
+
+  playBtn.addEventListener('click', () => {
+    if(audio.paused){
+      audio.play();
+      playBtn.innerHTML = `<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4.5V5H6v14zm7.5-14v14H18V5h-4.5z"/></svg>`; // pause icon
+    } else {
+      audio.pause();
+      playBtn.innerHTML = `<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>`; // play icon
+    }
+  });
+
+  audio.addEventListener('timeupdate', () => {
+    const progressPercent = (audio.currentTime / audio.duration) * 100;
+    progressBar.style.width = progressPercent + '%';
+  });
+
+  audio.addEventListener('ended', () => {
+    playBtn.innerHTML = `<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>`; // reset to play icon
+    progressBar.style.width = '0%';
+  });
+</script>
+</body>
+</html>
